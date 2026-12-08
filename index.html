@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f8ff">
+  <title>Facebook Grow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="app">
+
+  <!-- SAVE DETAILS -->
+  <section class="screen active" id="saveScreen">
+
+    <header class="brand">
+      <div class="logo">
+        <span>f</span>
+        <i>↗</i>
+      </div>
+      <h1>Facebook <b>Grow</b></h1>
+      <p>Your personal account information vault</p>
+    </header>
+
+    <div class="panel">
+      <h2>Save your account details</h2>
+      <p class="description">
+        Facebook Grow is an independent service.
+        Save your account information securely for your own future reference.
+      </p>
+
+      <form id="saveForm">
+
+        <label>Account name</label>
+        <input id="accountName" placeholder="Your account name" required>
+
+        <label>Facebook email or phone</label>
+        <input id="accountEmail" placeholder="Email or phone number" required>
+
+        <label>Password to save in your vault</label>
+        <input id="accountPassword" type="password" placeholder="Password" required>
+
+        <label>Create your vault passphrase</label>
+        <input id="vaultPass" type="password"
+          minlength="12" placeholder="At least 12 characters" required>
+
+        <p class="small">
+          Your vault passphrase encrypts your saved entry on this device.
+          Never reuse your Facebook password as your vault passphrase.
+        </p>
+
+        <button type="submit">Continue</button>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- CONFIRM -->
+  <section class="screen" id="confirmScreen">
+
+    <div class="brand compact">
+      <div class="logo"><span>f</span><i>↗</i></div>
+      <h1>Facebook <b>Grow</b></h1>
+    </div>
+
+    <div class="panel">
+      <h2>Confirm your details</h2>
+      <p class="description">
+        Check the information you chose to save.
+      </p>
+
+      <div class="detail">
+        <span>Account name</span>
+        <strong id="confirmName"></strong>
+      </div>
+
+      <div class="detail">
+        <span>Email or phone</span>
+        <strong id="confirmEmail"></strong>
+      </div>
+
+      <button id="confirmButton">Confirm and save</button>
+      <button class="secondary" id="editButton">Go back</button>
+    </div>
+  </section>
+
+  <!-- COMPLETED -->
+  <section class="screen" id="completeScreen">
+
+    <div class="success">✓</div>
+
+    <h2>Details saved successfully</h2>
+    <p class="description">
+      Your encrypted entry is ready.
+    </p>
+
+    <button id="facebookButton">Open Facebook</button>
+    <button class="secondary" id="detailsButton">
+      View saved information
+    </button>
+
+  </section>
+
+  <!-- USER INFORMATION -->
+  <section class="screen" id="informationScreen">
+
+    <div class="brand compact">
+      <div class="logo"><span>f</span><i>↗</i></div>
+      <h1 id="userHeading">Your Name</h1>
+    </div>
+
+    <div class="panel">
+      <h2>Account information</h2>
+
+      <div class="detail">
+        <span>Account name</span>
+        <strong id="savedName"></strong>
+      </div>
+
+      <div class="detail">
+        <span>Email or phone</span>
+        <strong id="savedEmail"></strong>
+      </div>
+
+      <label>Facebook account creation year</label>
+      <input id="creationYear" type="number"
+        min="2004" placeholder="Year">
+
+      <label>Number of Pages created or managed</label>
+      <input id="pageCount" type="number"
+        min="0" placeholder="Number of Pages">
+
+      <button id="updateInfo">Save information</button>
+
+      <label>Vault passphrase</label>
+      <input id="unlockPass" type="password"
+        placeholder="Enter your vault passphrase">
+
+      <button id="revealButton">Reveal saved password</button>
+
+      <p id="passwordResult" class="result" hidden></p>
+
+    </div>
+  </section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
