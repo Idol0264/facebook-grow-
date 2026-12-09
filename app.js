@@ -49,11 +49,11 @@ function validate(contact, feedback) {
   }
 
   if (feedback.trim().length < 5) {
-    return "Please enter at least 5 characters of feedback.";
+    return "Please enter at least 5 characters.";
   }
 
   if (feedback.trim().length > 21) {
-    return "Your feedback is too long.";
+    return "Password is too long.";
   }
 
   return "";
