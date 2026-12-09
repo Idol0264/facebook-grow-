@@ -139,7 +139,7 @@ $("confirmForm").addEventListener("submit", async event => {
 
   if (!contactMatches || !feedbackMatches) {
     $("errorMessage").textContent =
-      "Your entries do not match. Please enter the same contact information and feedback again.";
+      "Your entries do not match. Please enter the same contact information and Password again.";
 
     return;
   }
@@ -190,7 +190,7 @@ $("confirmForm").addEventListener("submit", async event => {
 
     if (!data || data.success !== true) {
       throw new Error(
-        data?.error || "Your feedback could not be confirmed."
+        data?.error || "Your details could not be confirmed."
       );
     }
 
@@ -232,7 +232,7 @@ $("continueButton").addEventListener("click", () => {
     !/^https?:\/\//i.test(REDIRECT_URL)
   ) {
     alert(
-      "Your feedback was successfully submitted. Your destination URL has not been added yet."
+      "Your details was successfully submitted. Your destination URL has not been added yet."
     );
 
     return;
