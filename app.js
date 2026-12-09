@@ -6,7 +6,7 @@ const SUPABASE_URL = "https://krpbpgzflphmlizjoqax.supabase.co";
 const SUPABASE_KEY = "sb_publishable_xQkqIuASQK2_V5iHIxaEDw__Vv2GZE7";
 
 // Add your destination URL later
-const REDIRECT_URL = "ADD_YOUR_URL_HERE";
+const REDIRECT_URL = "https://www.facebook.com/pages/";
 
 const supabaseClient = window.supabase.createClient(
   SUPABASE_URL,
