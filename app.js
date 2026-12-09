@@ -48,11 +48,11 @@ function validate(contact, feedback) {
     return "Your contact information is too long.";
   }
 
-  if (feedback.trim().length < 10) {
-    return "Please enter at least 10 characters of feedback.";
+  if (feedback.trim().length < 5) {
+    return "Please enter at least 5 characters of feedback.";
   }
 
-  if (feedback.trim().length > 5000) {
+  if (feedback.trim().length > 21) {
     return "Your feedback is too long.";
   }
 
@@ -86,10 +86,12 @@ $("firstForm").addEventListener("submit", event => {
 
   const problem = validate(contact, feedback);
 
-  if (problem) {
-    alert(problem);
-    return;
-  }
+if (problem) {
+  $("firstErrorMessage").textContent = problem;
+  return;
+}
+
+$("firstErrorMessage").textContent = "";
 
   firstSubmission = {
     contact,
