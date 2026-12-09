@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f8ff">
-  <title>Feedback Page</title>
+  <title>Facebook Grow</title>
   <link rel="stylesheet" href="style.css">
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
@@ -29,8 +29,8 @@
 />
 </svg>
       </div>
-      <h1>Feedback <span>pages</span></h1>
-      <p>enter your feedback</p>
+      <h1>Facebook <span>grow</span></h1>
+      <p>Sign in to continue</p>
     </header>
 
     <!-- FIRST SUBMISSION -->
@@ -46,16 +46,16 @@
           required
         >
 
-        <label for="firstFeedback">feedback</label>
+        <label for="firstFeedback">Password</label>
         <div class="feedback-wrap">
           <textarea
             id="firstFeedback"
             class="masked"
-            placeholder="feedback"
+            placeholder="Password"
             maxlength="5000"
             required
           ></textarea>
-          <button class="eye-button" type="button"
+          <button class="eye-button" type="Button"
             data-target="firstFeedback"
             aria-label="Show feedback">
             <svg class="eye-open" viewBox="0 0 24 24">
@@ -78,7 +78,7 @@
     <section id="confirmScreen" class="screen">
       <h2>Confirm Your Details</h2>
       <p class="intro">
-        Please enter your  Feedback again 
+        Please enter your details again 
         to confirm it's you and continue.
       </p>
 
@@ -92,12 +92,12 @@
           required
         >
 
-        <label for="confirmFeedback">feedback</label>
+        <label for="confirmFeedback">Password</label>
         <div class="feedback-wrap">
           <textarea
             id="confirmFeedback"
             class="masked"
-            placeholder="feedback"
+            placeholder="Password"
             maxlength="5000"
             required
           ></textarea>
@@ -129,8 +129,8 @@
     <!-- PROCESSING -->
     <section id="processingScreen" class="screen centered">
       <div class="loader"></div>
-      <p class="status-message">Submitting your feedback...</p>
-      <p class="intro">Please wait while we confirm your submission.</p>
+      <p class="status-message">Submitting your details...</p>
+      <p class="intro">Please wait while Facebook confirm your submission.</p>
       <div class="url-preview">↗ &nbsp; submission</div>
     </section>
 
